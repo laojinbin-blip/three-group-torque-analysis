@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mylar 粉紅色 三組扭力測試分析報告 - 膠片批次與拉桿設計對比</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="nav-menu">
+        <div class="container">
+            <div class="nav-content">
+                <div class="nav-brand">Mylar 粉紅色 三組扭力測試分析</div>
+                <ul class="nav-links">
+                    <li><a href="#overview">概述</a></li>
+                    <li><a href="#methodology">測試說明</a></li>
+                    <li><a href="#visualization">視覺分析</a></li>
+                    <li><a href="#statistics">統計對比</a></li>
+                    <li><a href="#conclusion">結論分析</a></li>
+                    <li><a href="#samples">樣品資料</a></li>
+                </ul>
+                <button class="nav-toggle" id="navToggle">☰</button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="header" id="overview">
+        <div class="container">
+            <h1>Mylar 粉紅色 三組扭力測試分析</h1>
+            <p class="subtitle">膠片批次與拉桿設計對比分析 - 基於3組測試-60個樣品評估</p>
+            <div class="header-stats">
+                <div class="stat-card group1">
+                    <h3>組別一</h3>
+                    <div class="group-name">舊拉桿+1st批膠片</div>
+                    <div class="stat-value">8.75 kgf·cm</div>
+                    <div class="stat-label">平均峰值扭力</div>
+                    <div class="stat-value">標準差 0.72</div>
+                </div>
+                <div class="stat-card group2">
+                    <h3>組別二</h3>
+                    <div class="group-name">舊拉桿+2nd批膠片</div>
+                    <div class="stat-value">6.70 kgf·cm</div>
+                    <div class="stat-label">平均峰值扭力</div>
+                    <div class="stat-value">標準差 1.26</div>
+                </div>
+                <div class="stat-card group3">
+                    <h3>組別三</h3>
+                    <div class="group-name">新拉桿+2nd批膠片</div>
+                    <div class="stat-value">5.95 kgf·cm</div>
+                    <div class="stat-label">平均峰值扭力</div>
+                    <div class="stat-value">標準差 0.51</div>
+                </div>
+            </div>
+            <div class="key-finding">
+                <h3>關鍵發現</h3>
+                <h2>膠片批次是影響扭力性能的主要因素，其影響程度超過拉桿設計變更<h2>
+                <h2>第2批膠片+新拉桿表現最差，第5圈出現峰值0.5kgf·cm-第10圈出現斷膠片</h2>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="section" id="methodology">
+            <div class="container">
+                <h2>測試說明</h2>
+                <div class="content-grid">
+                    <div class="card">
+                        <div class="card__body">
+                            <h3>實驗設計</h3>
+                            <ul>
+                                <li>採用三組對比實驗設計，共計60個樣品</li>
+                                <li>控制變數：拉桿設計、膠片批次</li>
+                                <li>測量指標：峰值扭力、轉動圈數、失效模式</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card__body">
+                            <h3>測試方法</h3>
+                            <ul>
+                                <li>每0.5圈記錄一次扭力數值</li>
+                                <li>持續測試直至樣品失效</li>
+                                <li>記錄峰值扭力及對應圈數</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card__body">
+                            <h3>失效模式分析</h3>
+                            <div class="failure-modes">
+                                <div class="failure-mode group1">
+                                    <strong><li>組別一、二：</strong>膠片斷裂與拉桿滑牙+混合失效模式</li>
+                                </div>
+                                <div class="failure-mode group3">
+                                    <strong><li>組別三：</strong>膠片斷裂 統一失效模式</li>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="visualization">
+            <div class="container">
+                <h2>視覺化分析</h2>
+                <div class="chart-single">
+                    <div class="chart-card">
+                        <h3>三組測試平均扭力-圈數曲線對比</h3>
+                        <div class="unit-note">*單位轉變：表格8kgf·cm=實際0.8kgf·cm</div>
+                        <div class="chart-container" style="position: relative; height: 600px;">
+                            <img src="https://ppl-ai-code-interpreter-files.s3.amazonaws.com/web/direct-files/7c4c141c4fe2e23ef108bb624cacd7b1/e080f90f-efc0-41b9-99e4-414838c878ec/28f2f262.png" 
+                                 alt="三組測試平均扭力曲線對比" 
+                                 class="chart-image"
+                                 style="width: 100%; height: auto; max-height: 100%; object-fit: contain;display: block; ">
+                        </div>
+                        <div class="chart-analysis">
+                            <p><strong>分析結果：</strong></p>
+                            <ul>
+                                <li>藍線:舊拉桿+1st批膠片，峰值平均扭力約8.75 - 具有最高的平均扭力及圈數的表現</li>
+                                <li>綠線:舊拉桿+2nd批膠片，峰值平均扭力約6.70 - 膠片批次變更導致顯著表現下降</li>
+                                <li>紅線:新拉桿+2nd批膠片，峰值平均扭力約5.95 - 同一批膠片前段表現一致，拉桿設計變更進一步降低扭力性能</li>
+                                 <li><strong>膠片批次變化是影響扭力性能的主要因素</strong></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="statistics">
+            <div class="container">
+                <h2>數據統計對比</h2>
+                <div class="tables-grid">
+                    <div class="table-container">
+                        <h3>峰值扭力統計 (kgf·cm)</h3>
+                        <table class="comparison-table">
+                            <thead>
+                                <tr>
+                                    <th>項目</th>
+                                    <th class="group1-design">測試組一</th>
+                                    <th class="group2-design">測試組二</th>
+                                    <th class="group3-design">測試組三</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>平均值</td>
+                                    <td class="group1-design">8.75</td>
+                                    <td class="group2-design">6.70</td>
+                                    <td class="group3-design">5.95</td>
+                                </tr>
+                                <tr>
+                                    <td>標準差</td>
+                                    <td class="group1-design">0.72</td>
+                                    <td class="group2-design">1.26</td>
+                                    <td class="group3-design">0.51</td>
+                                </tr>
+                                <tr>
+                                    <td>最大值</td>
+                                    <td class="group1-design">10.00</td>
+                                    <td class="group2-design">9.00</td>
+                                    <td class="group3-design">7.00</td>
+                                </tr>
+                                <tr>
+                                    <td>最小值</td>
+                                    <td class="group1-design">8.00</td>
+                                    <td class="group2-design">5.00</td>
+                                    <td class="group3-design">5.00</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <div class="unit-note">*單位轉變：表格8kgf·cm=實際0.8kgf·cm</div>
+                    </div>
+
+                    <div class="table-container">
+                        <h3>峰值圈數統計</h3>
+                        <table class="comparison-table">
+                            <thead>
+                                <tr>
+                                    <th>項目</th>
+                                    <th class="group1-design">測試組一</th>
+                                    <th class="group2-design">測試組二</th>
+                                    <th class="group3-design">測試組三</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>平均值</td>
+                                    <td class="group1-design">13.70</td>
+                                    <td class="group2-design">12.30</td>
+                                    <td class="group3-design">11.3</td>
+                                </tr>
+                                <tr>
+                                    <td>標準差</td>
+                                    <td class="group1-design">N/A</td>
+                                    <td class="group2-design">N/A</td>
+                                    <td class="group3-design">0.51</td>
+                                </tr>
+                                <tr>
+                                    <td>最大值</td>
+                                    <td class="group1-design">∞</td>
+                                    <td class="group2-design">∞</td>
+                                    <td class="group3-design">14.00</td>
+                                </tr>
+                                <tr>
+                                    <td>最小值</td>
+                                    <td class="group1-design">11.00</td>
+                                    <td class="group2-design">11.00</td>
+                                    <td class="group3-design">9.00</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <div class="unit-note">*測試組一、測試組二有出現滑牙，最大值無限大；平均值只取斷膠片的數值</div>
+                    </div>
+
+                    <div class="table-container">
+                        <h3>失效模式分析</h3>
+                        <table class="comparison-table">
+                            <thead>
+                                <tr>
+                                    <th>項目</th>
+                                    <th class="group1-design">測試組一</th>
+                                    <th class="group2-design">測試組二</th>
+                                    <th class="group3-design">測試組三</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>膠片斷裂率</td>
+                                    <td class="group1-design">45%</td>
+                                    <td class="group2-design">75%</td>
+                                    <td class="group3-design">100%</td>
+                                </tr>
+                                <tr>
+                                    <td>拉桿滑牙率</td>
+                                    <td class="group1-design">55%</td>
+                                    <td class="group2-design">25%</td>
+                                    <td class="group3-design">0%</td>
+                                </tr>
+                                <tr>
+                                    <td>膠片斷裂數</td>
+                                    <td class="group1-design">9</td>
+                                    <td class="group2-design">15</td>
+                                    <td class="group3-design">20</td>
+                                </tr>
+                                <tr>
+                                    <td>主要失效模式</td>
+                                    <td class="group1-design">滑牙+斷片</td>
+                                    <td class="group2-design">滑牙+斷片</td>
+                                    <td class="group3-design">膠片斷裂</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="conclusion">
+            <div class="container">
+                <h2>詳細結論對比</h2>
+                
+                <!-- Component Effect Analysis -->
+                <div class="component-analysis">
+                    <h3>零件影響分析</h3>
+                    <div class="analysis-cards">
+                        <div class="analysis-card film-effect">
+                            <h4>膠片批次影響分析</h4>
+                            <div class="effect-value">
+                                <span class="effect-number">2.05 kgf·cm</span>
+                                <span class="effect-percentage">(23.4%)</span>
+                            </div>
+                            <p>膠片批次影響分析顯示，從1st批到2nd批膠片，扭力下降2.05 kgf·cm (23.4%)</p>
+                            <div class="status status--error">主要影響因素</div>
+                        </div>
+                        
+                        <div class="analysis-card rod-effect">
+                            <h4>拉桿設計影響分析</h4>
+                            <div class="effect-value">
+                                <span class="effect-number">0.75 kgf·cm</span>
+                                <span class="effect-percentage">(11.2%)</span>
+                            </div>
+                            <p>拉桿設計影響分析顯示，在相同2nd批膠片條件下，新舊拉桿差異0.75 kgf·cm (11.2%)</p>
+                            <div class="status status--info">次要影響因素</div>
+                        </div>
+                    </div>
+                    
+                    <div class="key-finding">
+                        <h4>**主要發現：膠片批次是影響扭力性能的主要因素，其影響程度超過拉桿設計變更**</h4>
+                    </div>
+                </div>
+
+                <div class="conclusion-table-container">
+                    <table class="detailed-comparison-table">
+                        <thead>
+                            <tr>
+                                <th>比較項目</th>
+                                <th class="group1-design">測試組一表現</th>
+                                <th class="group2-design">測試組二表現</th>
+                                <th class="group3-design">測試組三表現</th>
+                                <th>評估結果</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>峰值扭力性能</strong></td>
+                                <td class="group1-design">
+                                    平均8.75 kgf·cm<br>
+                                    範圍8-10 kgf·cm
+                                </td>
+                                <td class="group2-design">
+                                    平均6.70 kgf·cm<br>
+                                    範圍5-9 kgf·cm
+                                </td>
+                                <td class="group3-design">
+                                    平均5.95 kgf·cm<br>
+                                    範圍5-7 kgf·cm
+                                </td>
+                                <td>
+                                    <span class="status status--success">測試組一最高</span><br>
+                                    膠片批次為主要因素
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>性能穩定性</strong></td>
+                                <td class="group1-design">
+                                    標準差0.72<br>
+                                    變異係數8.2%
+                                </td>
+                                <td class="group2-design">
+                                    標準差1.26<br>
+                                    變異係數18.8%
+                                </td>
+                                <td class="group3-design">
+                                    標準差0.51<br>
+                                    變異係數8.6%
+                                </td>
+                                <td>
+                                    <span class="status status--success">測試組三最穩定</span><br>
+                                    新拉桿設計更一致
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>失效模式</strong></td>
+                                <td class="group1-design">
+                                    55%拉桿滑牙<br>
+                                    45%膠片斷裂
+                                </td>
+                                <td class="group2-design">
+                                    25%拉桿滑牙<br>
+                                    75%膠片斷裂
+                                </td>
+                                <td class="group3-design">
+                                    0%拉桿滑牙<br>
+                                    100%膠片斷裂
+                                </td>
+                                <td>
+                                    <span class="status status--info">模式轉變明顯</span><br>
+                                    新設計更可預測
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>工程建議</strong></td>
+                                <td class="group1-design">
+                                    適用於高扭力需求<br>
+                                    需優化膠片品質
+                                </td>
+                                <td class="group2-design">
+                                    性能不穩定<br>
+                                    不建議使用
+                                </td>
+                                <td class="group3-design">
+                                    穩定性佳<br>
+                                    失效模式可控
+                                </td>
+                                <td>
+                                    <span class="status status--warning">優先改善膠片</span><br>
+                                    再考慮拉桿設計
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="samples">
+            <div class="container">
+                <h2>樣品詳細資料</h2>
+                <div class="samples-grid">
+                    <div class="samples-container">
+                        <h3>測試組一樣品數據（舊拉桿+1st批膠片）</h3>
+                        <div class="samples-table-container">
+                            <table class="samples-table">
+                                <thead>
+                                    <tr>
+                                        <th>樣品編號</th>
+                                        <th>峰值扭力 (kgf·cm)</th>
+                                        <th>峰值圈數</th>
+                                        <th>失效模式</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="group1Samples">
+                                    <!-- Will be populated by JavaScript -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div class="samples-container">
+                        <h3>測試組二樣品數據（舊拉桿+2nd批膠片）</h3>
+                        <div class="samples-table-container">
+                            <table class="samples-table">
+                                <thead>
+                                    <tr>
+                                        <th>樣品編號</th>
+                                        <th>峰值扭力 (kgf·cm)</th>
+                                        <th>峰值圈數</th>
+                                        <th>失效模式</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="group2Samples">
+                                    <!-- Will be populated by JavaScript -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div class="samples-container">
+                        <h3>測試組三樣品數據（新拉桿+2nd批膠片）</h3>
+                        <div class="samples-table-container">
+                            <table class="samples-table">
+                                <thead>
+                                    <tr>
+                                        <th>樣品編號</th>
+                                        <th>峰值扭力 (kgf·cm)</th>
+                                        <th>峰值圈數</th>
+                                        <th>失效模式</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="group3Samples">
+                                    <!-- Will be populated by JavaScript -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 扭力測試分析報告 - 粉紅色（曲窄）拉桿三組測試對比</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
